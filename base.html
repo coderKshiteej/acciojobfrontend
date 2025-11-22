@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Tasks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            background-color: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        #output-box {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid black;
+            min-height: 150px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Employee Array Functions</h2>
+
+    <button onclick="PrintDeveloperbyMap()">Print Developers (map)</button>
+    <button onclick="PrintDeveloperbyForEach()">Print Developers (forEach)</button>
+    <button onclick="addData()">Add Data</button>
+    <button onclick="removeAdmin()">Remove Admin</button>
+    <button onclick="ConcatinateArray()">Concat Arrays</button>
+
+    <div id="output-box">Output will appear here...</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
